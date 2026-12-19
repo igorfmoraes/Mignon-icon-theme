@@ -37,7 +37,7 @@ The theme is also distributed through:
 
 - openDesktop.org and its associated platforms (Pling, GNOME-Look, KDE-Look)
 - Fedora COPR
-- AUR (in development)
+- AUR (on hold: AUR account registration is currently closed)
 
 These methods build the package on their own servers, so the desktop-environment-based fallback logic described above does not apply — only installation via the git-cloned script builds the `Inherits` list dynamically.
 
