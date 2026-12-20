@@ -2,7 +2,7 @@ Name:           mignon-icon-theme
 Version:        {{{ git_repo_version }}}
 Release:        1%{?dist}
 Summary:        Flat, pastel-colored icon theme for your Linux workspace
-License:        GPLv3+
+License:        AGPL-3.0-or-later
 URL:            https://github.com/igorfmoraes/Mignon-icon-theme
 VCS:            {{{ git_repo_vcs }}}
 Source0:        {{{ git_repo_pack }}}
@@ -61,3 +61,6 @@ done
 %{_datadir}/icons/Mignon-pastel/
 %{_datadir}/icons/Mignon-pastel-light/
 %{_datadir}/icons/Mignon-pastel-dark/
+
+%changelog
+{{{ git_repo_changelog }}}
